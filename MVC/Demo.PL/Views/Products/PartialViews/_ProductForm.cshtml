@@ -1,0 +1,25 @@
+@model ProductViewModel
+<input type="hidden" asp-for="Id" />
+<input type="hidden" asp-for="ImageName" />
+<div class="mb-3">
+    <label class="form-label" asp-for="Name"></label>
+    <input class="form-control" asp-for="Name" />
+    <span class="text-danger" asp-validation-for="Name"></span>
+</div>
+<div class="mb-3">
+    <label class="form-label" asp-for="Price"></label>
+    <input class="form-control" asp-for="Price" />
+    <span class="text-danger" asp-validation-for="Price"></span>
+</div>
+<div class="mb-3">
+    <label class="form-label" asp-for="CategoryId">Category</label>
+    <select class="form-select" asp-for="CategoryId" asp-items="ViewBag.Categories"><option value="">Choose a category</option></select>
+    <span class="text-danger" asp-validation-for="CategoryId"></span>
+</div>
+<div class="mb-3">
+    <label class="form-label" asp-for="Image">Product image</label>
+    <input class="form-control" asp-for="Image" accept=".jpg,.jpeg,.png,.gif,.webp" />
+    <span class="text-danger" asp-validation-for="Image"></span>
+    @if (!string.IsNullOrWhiteSpace(Model.ImageName))
+    { <img src="~/Files/Products/@Model.ImageName" class="img-thumbnail mt-2" style="max-height:140px" alt="Current product image" /> }
+</div>

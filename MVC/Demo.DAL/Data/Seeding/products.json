@@ -1,0 +1,7 @@
+[
+  { "Id": 1, "Name": "Chai", "Price": 18.00, "CategoryId": 1, "ImageName": null },
+  { "Id": 2, "Name": "Chang", "Price": 19.00, "CategoryId": 1, "ImageName": null },
+  { "Id": 3, "Name": "Aniseed Syrup", "Price": 10.00, "CategoryId": 2, "ImageName": null },
+  { "Id": 4, "Name": "Chef Anton's Cajun Seasoning", "Price": 22.00, "CategoryId": 2, "ImageName": null },
+  { "Id": 5, "Name": "Compact Camera", "Price": 249.99, "CategoryId": 3, "ImageName": null }
+]

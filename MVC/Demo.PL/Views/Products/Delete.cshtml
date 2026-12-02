@@ -1,0 +1,9 @@
+@model ProductViewModel
+@{ ViewData["Title"] = "Delete Product"; }
+<h1 class="mt-4">Delete product</h1>
+<div class="alert alert-warning">This product will be removed from the catalog.</div>
+<p>Delete <strong>@Model.Name</strong> (@Model.Price.ToString("C"))?</p>
+<form asp-action="Delete" asp-route-id="@Model.Id" method="post">
+    <button class="btn btn-danger" type="submit">Delete</button>
+    <a class="btn btn-secondary" asp-action="Index">Cancel</a>
+</form>
